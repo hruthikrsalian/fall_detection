@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Processing</title>
+<style>
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Segoe UI", sans-serif;
+    color: white;
+}
+
+.card {
+    padding: 50px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(15px);
+    text-align: center;
+}
+</style>
+</head>
+<body>
+
+<div class="card">
+    <h1>🎬 Processing Started</h1>
+    <p>Video: {{ filename }}</p>
+    <p>Detection window opened.</p>
+
+    <br>
+    <a href="/" style="color:#00e676;">Return Home</a>
+</div>
+
+</body>
+</html>

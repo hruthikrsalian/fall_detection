@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Elderly AI Monitoring</title>
+<style>
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Segoe UI", sans-serif;
+    color: white;
+}
+
+.card {
+    width: 500px;
+    padding: 50px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(15px);
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 12px;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.live-btn {
+    background: linear-gradient(45deg, #00c853, #00e676);
+    color: white;
+}
+
+.upload-btn {
+    background: linear-gradient(45deg, #ffb300, #ffd54f);
+    color: black;
+}
+</style>
+</head>
+<body>
+
+<div class="card">
+    <h1>🧠 Elderly AI Monitoring System</h1>
+
+    <form action="/live">
+        <button class="live-btn">🎥 Start Live Detection</button>
+    </form>
+
+    <form action="/upload">
+        <button class="upload-btn">📁 Upload Video for Detection</button>
+    </form>
+</div>
+
+</body>
+</html>
